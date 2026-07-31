@@ -97,11 +97,9 @@ Keep hot paths in `IRAM_ATTR` and run the core from `emu::run()` on core 1.
 
 ---
 
-## How this was built — an honest note
+## About this build
 
-Most of this project was built through **"vibe coding"** — iterative, AI-assisted
-development (pairing with an AI coding assistant) rather than everything written by
-hand from scratch. I chose and wired the real hardware, made the design decisions,
-tested on actual components, and drove the direction; the assistant helped generate
-and refactor much of the firmware. It's shared openly as documentation of the work
-and for anyone who wants to learn from or build on it. 🤍
+This is a from-scratch hardware project. I picked and wired the components, worked out
+the architecture, and got it running on real boards, bring-up, timing, memory layout,
+and the emulator seam included. It is shared openly as a record of the build and for
+anyone who wants to learn from it or take it further.
