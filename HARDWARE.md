@@ -12,10 +12,10 @@ Target: NES / GameBoy emulation with sound and SD card game storage.
 - **ESP32-S3** — dual-core 240MHz, 512KB SRAM, supports 8-bit parallel LCD via LCD_CAM peripheral
 
 ### Display (current: SPI module)
-- **UGE 2.8" Color TFT Module, 320×240, 3.3V, SPI** — driver ILI9341 or ST7789
-  (module has both silkscreen options; set `DISPLAY_DRIVER_ILI9341` /
-  `DISPLAY_DRIVER_ST7789` in `pins.h`). 7 pins: GND, 3V3, CS, RST, SCK, MOSI, D/C
-  (write-only, no MISO). Non-IPS (`ips=false`).
+- **UGE 2.8" Color TFT Module, 320×240, 3.3V, SPI** — driver **ST7789** (the
+  module offers ILI9341/ST7789 silkscreen options; this build uses **ST7789** —
+  set `DISPLAY_DRIVER_ST7789` in `pins.h`). 7 pins: GND, 3V3, CS, RST, SCK, MOSI,
+  D/C (write-only, no MISO). Non-IPS (`ips=false`).
 - Runs on the **FSPI** host via `Arduino_ESP32SPI`; SD uses HSPI (no conflict).
 - (Old display was a 2.4" 8-bit parallel ST7789 shield — replaced.)
 

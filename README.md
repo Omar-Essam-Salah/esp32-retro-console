@@ -4,8 +4,6 @@ A handheld, multi-system retro game console built from scratch — custom hardwa
 (ESP32-S3 + colour TFT + I2S amplifier + joystick) with firmware that boots to an
 SD-card ROM browser and runs games through per-system emulator cores.
 
-![Retro Gaming Console — the hardware](hardware.jpeg)
-
 Licensed under the [MIT License](LICENSE). Bundled emulator cores and homebrew
 ROMs keep their own licenses — see [NOTICES.md](NOTICES.md).
 
@@ -27,7 +25,7 @@ ROMs keep their own licenses — see [NOTICES.md](NOTICES.md).
 | Part | Notes |
 |---|---|
 | **ESP32-S3** | dual-core 240 MHz, 8 MB octal PSRAM |
-| **2.8" TFT, 320×240, SPI** | ILI9341 / ST7789 |
+| **2.8" TFT, 320×240, SPI** | UGE module — **ST7789** driver |
 | **MAX98357A** | I2S mono DAC + amplifier (3 W) |
 | **5-way joystick + 2 buttons** | UP/DOWN/LEFT/RIGHT/MID + SET/RST |
 | **microSD module** (HW-125) | FAT32, holds the ROMs |
