@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
---------------------------------------------------------------------------------
-
-NOTE: The MIT license above covers the ORIGINAL code authored for this project
-(everything under src/, tools/, and the project config). It does NOT relicense
-the third-party components bundled for convenience — the emulator cores under
-lib/ and the homebrew game ROMs under games_legal/ each remain under their own
-licenses and belong to their respective authors. See NOTICES.md for details.
