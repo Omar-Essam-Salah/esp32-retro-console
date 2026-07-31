@@ -1,0 +1,23 @@
+# PlatformIO build output
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editors / IDE / tooling
+.vscode/
+.claude/
+*.code-workspace
+
+# Backups / temp
+*.bak
+*.tmp
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Trademarked / derivative ROMs — kept locally, NOT published (verify licensing first)
+games_legal/TmntDemo.nes
+games_legal/SuperMarioClouds.nes
+games_legal/FlyingMegaman-MegaManJet.nes

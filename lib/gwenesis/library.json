@@ -1,0 +1,19 @@
+{
+  "name": "gwenesis",
+  "version": "0.1.0",
+  "description": "Sega Genesis / Mega Drive emulator core (AGPL-3.0, see LICENSE). Vendored core/ only from https://github.com/bzhxx/gwenesis; VDP/bus/YM2612 adapted locally for RGB565 output and PSRAM allocation.",
+  "url": "https://github.com/bzhxx/gwenesis",
+  "build": {
+    "includeDir": "src",
+    "srcDir": "src",
+    "flags": [
+      "-Isrc/bus",
+      "-Isrc/cpus/M68K",
+      "-Isrc/cpus/Z80",
+      "-Isrc/io",
+      "-Isrc/savestate",
+      "-Isrc/sound",
+      "-Isrc/vdp"
+    ]
+  }
+}
