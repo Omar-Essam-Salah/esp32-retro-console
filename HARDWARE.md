@@ -81,7 +81,7 @@ Target: NES / GameBoy emulation with sound and SD card game storage.
 | COM    | GND          |
 
 > All button pins: INPUT_PULLUP, active LOW
-> ⚠️ GPIO 35/36/37 are NOT usable on this board — the chip has embedded
+> GPIO 35/36/37 are NOT usable on this board — the chip has embedded
 > 8MB octal PSRAM (AP_3v3) which claims them internally.
 
 ---

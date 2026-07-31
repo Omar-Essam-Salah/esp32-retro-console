@@ -67,7 +67,7 @@ void loop() {
 // Low-level SD-in-SPI-mode probe (temporary diag). Bit-bangs CMD0/CMD8 at a
 // slow clock and prints the raw responses, so we can tell "card never
 // answers" (wiring) apart from "answers but library fails" (software).
-// Pins per claude.md: SS=13, DI/MOSI=14, DO/MISO=15, SCK=16.
+// Pins per hardware notes: SS=13, DI/MOSI=14, DO/MISO=15, SCK=16.
 // ---------------------------------------------------------------------------
 #include "config/pins.h"
 
